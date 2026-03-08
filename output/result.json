@@ -31,7 +31,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "样式名称:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -63,11 +63,11 @@
   {
     "id": 1,
     "original_text": "Brand Name/Logo:",
-    "confidence": 0.9673041701316833,
+    "confidence": 0.9776661396026611,
     "bbox": [
       [
-        30.0,
-        34.0
+        31.0,
+        35.0
       ],
       [
         111.0,
@@ -75,18 +75,18 @@
       ],
       [
         111.0,
-        49.0
+        48.0
       ],
       [
-        30.0,
+        31.0,
         48.0
       ]
     ],
     "rect_xywh": [
-      30,
-      34,
-      81,
-      15
+      31,
+      35,
+      80,
+      13
     ],
     "region": "table",
     "group_id": null,
@@ -96,14 +96,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      97,
-      97,
-      97
+      118,
+      118,
+      118
     ],
     "text_color_rgb": [
-      97,
-      97,
-      97
+      118,
+      118,
+      118
     ],
     "best_text_color_rgb": [
       0,
@@ -113,18 +113,18 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      30,
-      34,
-      81,
-      15
+      31,
+      35,
+      80,
+      13
     ],
     "align": "center",
-    "is_bold": false
+    "is_bold": true
   },
   {
     "id": 2,
     "original_text": "Designer's Name:",
-    "confidence": 0.9745350480079651,
+    "confidence": 0.9750201106071472,
     "bbox": [
       [
         126.0,
@@ -246,7 +246,7 @@
   {
     "id": 4,
     "original_text": "Season/Release:",
-    "confidence": 0.9958924651145935,
+    "confidence": 0.995086669921875,
     "bbox": [
       [
         368.0,
@@ -368,10 +368,10 @@
   {
     "id": 6,
     "original_text": "Factory Details:",
-    "confidence": 0.9631533622741699,
+    "confidence": 0.9592993855476379,
     "bbox": [
       [
-        574.0,
+        575.0,
         36.0
       ],
       [
@@ -380,18 +380,18 @@
       ],
       [
         650.0,
-        50.0
+        49.0
       ],
       [
-        574.0,
-        50.0
+        575.0,
+        49.0
       ]
     ],
     "rect_xywh": [
-      574,
+      575,
       36,
-      76,
-      14
+      75,
+      13
     ],
     "region": "table",
     "group_id": null,
@@ -402,12 +402,12 @@
     "group_render_rect_xywh": null,
     "text_color_bgr": [
       118,
-      119,
+      118,
       119
     ],
     "text_color_rgb": [
       119,
-      119,
+      118,
       118
     ],
     "best_text_color_rgb": [
@@ -418,13 +418,13 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      574,
+      575,
       36,
-      76,
-      14
+      75,
+      13
     ],
     "align": "center",
-    "is_bold": false
+    "is_bold": true
   },
   {
     "id": 7,
@@ -489,6 +489,67 @@
   },
   {
     "id": 8,
+    "original_text": "VL",
+    "confidence": 0.5166183710098267,
+    "bbox": [
+      [
+        890.0,
+        51.0
+      ],
+      [
+        914.0,
+        51.0
+      ],
+      [
+        914.0,
+        60.0
+      ],
+      [
+        890.0,
+        60.0
+      ]
+    ],
+    "rect_xywh": [
+      890,
+      51,
+      24,
+      9
+    ],
+    "region": "image",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "image_region_protect",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      23,
+      20,
+      32
+    ],
+    "text_color_rgb": [
+      32,
+      20,
+      23
+    ],
+    "best_text_color_rgb": [
+      255,
+      255,
+      255
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      890,
+      51,
+      24,
+      9
+    ],
+    "align": "center",
+    "is_bold": false
+  },
+  {
+    "id": 9,
     "original_text": "Size Range/Sample:",
     "confidence": 0.9820427298545837,
     "bbox": [
@@ -549,92 +610,31 @@
     "is_bold": true
   },
   {
-    "id": 9,
-    "original_text": "Contact Information:",
-    "confidence": 0.9702874422073364,
-    "bbox": [
-      [
-        256.0,
-        76.0
-      ],
-      [
-        354.0,
-        76.0
-      ],
-      [
-        354.0,
-        89.0
-      ],
-      [
-        256.0,
-        89.0
-      ]
-    ],
-    "rect_xywh": [
-      256,
-      76,
-      98,
-      13
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      107,
-      107,
-      107
-    ],
-    "text_color_rgb": [
-      107,
-      107,
-      107
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      256,
-      76,
-      98,
-      13
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
     "id": 10,
-    "original_text": "Pattern File Name:",
-    "confidence": 0.9653981328010559,
+    "original_text": "Contact Information:",
+    "confidence": 0.9896564483642578,
     "bbox": [
       [
-        369.0,
+        256.0,
         76.0
       ],
       [
-        458.0,
+        354.0,
         76.0
       ],
       [
-        458.0,
+        354.0,
         89.0
       ],
       [
-        369.0,
+        256.0,
         89.0
       ]
     ],
     "rect_xywh": [
-      369,
+      256,
       76,
-      89,
+      98,
       13
     ],
     "region": "table",
@@ -645,14 +645,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      104,
-      104,
-      104
+      107,
+      107,
+      107
     ],
     "text_color_rgb": [
-      104,
-      104,
-      104
+      107,
+      107,
+      107
     ],
     "best_text_color_rgb": [
       0,
@@ -662,9 +662,9 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      369,
+      256,
       76,
-      89,
+      98,
       13
     ],
     "align": "center",
@@ -672,31 +672,31 @@
   },
   {
     "id": 11,
-    "original_text": "Colorways:",
-    "confidence": 0.9944334030151367,
+    "original_text": "Pattern File Name:",
+    "confidence": 0.9559493660926819,
     "bbox": [
       [
-        470.0,
+        370.0,
         76.0
       ],
       [
-        524.0,
+        458.0,
         76.0
       ],
       [
-        524.0,
-        90.0
+        458.0,
+        89.0
       ],
       [
-        470.0,
-        90.0
+        370.0,
+        89.0
       ]
     ],
     "rect_xywh": [
-      470,
+      370,
       76,
-      54,
-      14
+      88,
+      13
     ],
     "region": "table",
     "group_id": null,
@@ -706,14 +706,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      122,
-      125,
-      128
+      104,
+      104,
+      104
     ],
     "text_color_rgb": [
-      128,
-      125,
-      122
+      104,
+      104,
+      104
     ],
     "best_text_color_rgb": [
       0,
@@ -723,101 +723,40 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      470,
+      370,
       76,
-      54,
-      14
+      88,
+      13
     ],
     "align": "center",
     "is_bold": true
   },
   {
     "id": 12,
-    "original_text": "Product Category:",
-    "confidence": 0.9486610293388367,
+    "original_text": "Colorways:",
+    "confidence": 0.9947916269302368,
     "bbox": [
       [
-        574.0,
-        75.0
-      ],
-      [
-        660.0,
+        471.0,
         76.0
       ],
       [
-        659.0,
-        90.0
+        524.0,
+        76.0
       ],
       [
-        573.0,
+        524.0,
+        89.0
+      ],
+      [
+        471.0,
         89.0
       ]
     ],
     "rect_xywh": [
-      573,
-      75,
-      87,
-      15
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      107,
-      107,
-      107
-    ],
-    "text_color_rgb": [
-      107,
-      107,
-      107
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      573,
-      75,
-      87,
-      15
-    ],
-    "align": "center",
-    "is_bold": false
-  },
-  {
-    "id": 13,
-    "original_text": "Style Description:",
-    "confidence": 0.9688359498977661,
-    "bbox": [
-      [
-        685.0,
-        76.0
-      ],
-      [
-        768.0,
-        76.0
-      ],
-      [
-        768.0,
-        89.0
-      ],
-      [
-        685.0,
-        89.0
-      ]
-    ],
-    "rect_xywh": [
-      685,
+      471,
       76,
-      83,
+      53,
       13
     ],
     "region": "table",
@@ -828,14 +767,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      115,
-      115,
-      115
+      121,
+      123,
+      126
     ],
     "text_color_rgb": [
-      115,
-      115,
-      115
+      126,
+      123,
+      121
     ],
     "best_text_color_rgb": [
       0,
@@ -845,58 +784,58 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      685,
+      471,
       76,
-      83,
+      53,
       13
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 14,
-    "original_text": "Description",
-    "confidence": 0.9971544146537781,
+    "id": 13,
+    "original_text": "Product Category:",
+    "confidence": 0.9690719842910767,
     "bbox": [
       [
-        106.0,
-        116.0
+        575.0,
+        76.0
       ],
       [
-        165.0,
-        116.0
+        660.0,
+        76.0
       ],
       [
-        165.0,
-        129.0
+        660.0,
+        90.0
       ],
       [
-        106.0,
-        129.0
+        575.0,
+        90.0
       ]
     ],
     "rect_xywh": [
-      106,
-      116,
-      59,
-      13
+      575,
+      76,
+      85,
+      14
     ],
     "region": "table",
     "group_id": null,
-    "action": "translated",
-    "translated_text": "描述",
-    "reason": "translated",
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      73,
-      73,
-      73
+      109,
+      109,
+      109
     ],
     "text_color_rgb": [
-      73,
-      73,
-      73
+      109,
+      109,
+      109
     ],
     "best_text_color_rgb": [
       0,
@@ -906,9 +845,70 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      106,
-      116,
-      59,
+      575,
+      76,
+      85,
+      14
+    ],
+    "align": "center",
+    "is_bold": false
+  },
+  {
+    "id": 14,
+    "original_text": "Style Description:",
+    "confidence": 0.9698004126548767,
+    "bbox": [
+      [
+        685.0,
+        76.0
+      ],
+      [
+        768.0,
+        76.0
+      ],
+      [
+        768.0,
+        89.0
+      ],
+      [
+        685.0,
+        89.0
+      ]
+    ],
+    "rect_xywh": [
+      685,
+      76,
+      83,
+      13
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      115,
+      115,
+      115
+    ],
+    "text_color_rgb": [
+      115,
+      115,
+      115
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      685,
+      76,
+      83,
       13
     ],
     "align": "center",
@@ -916,6 +916,67 @@
   },
   {
     "id": 15,
+    "original_text": "Description",
+    "confidence": 0.9532079696655273,
+    "bbox": [
+      [
+        106.0,
+        115.0
+      ],
+      [
+        165.0,
+        115.0
+      ],
+      [
+        165.0,
+        128.0
+      ],
+      [
+        106.0,
+        128.0
+      ]
+    ],
+    "rect_xywh": [
+      106,
+      115,
+      59,
+      13
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "translated",
+    "translated_text": "描述",
+    "reason": "cache_hit",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      75,
+      75,
+      75
+    ],
+    "text_color_rgb": [
+      75,
+      75,
+      75
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      106,
+      115,
+      59,
+      13
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 16,
     "original_text": "Placement",
     "confidence": 0.9962433576583862,
     "bbox": [
@@ -976,7 +1037,7 @@
     "is_bold": true
   },
   {
-    "id": 16,
+    "id": 17,
     "original_text": "Color Details",
     "confidence": 0.9650866985321045,
     "bbox": [
@@ -1007,7 +1068,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "颜色详情",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -1037,7 +1098,7 @@
     "is_bold": false
   },
   {
-    "id": 17,
+    "id": 18,
     "original_text": "Quantity",
     "confidence": 0.9962142705917358,
     "bbox": [
@@ -1068,7 +1129,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "数量",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -1098,7 +1159,7 @@
     "is_bold": true
   },
   {
-    "id": 18,
+    "id": 19,
     "original_text": "Cost",
     "confidence": 0.998416543006897,
     "bbox": [
@@ -1159,7 +1220,7 @@
     "is_bold": true
   },
   {
-    "id": 19,
+    "id": 20,
     "original_text": "Unit of Measure",
     "confidence": 0.9687238335609436,
     "bbox": [
@@ -1220,7 +1281,7 @@
     "is_bold": true
   },
   {
-    "id": 20,
+    "id": 21,
     "original_text": "Fabric: 97% Cotton,3% Spandex Poplin5.5 oz, 60Main Fabric",
     "confidence": 0.9241291284561157,
     "bbox": [
@@ -1281,7 +1342,7 @@
     "is_bold": false
   },
   {
-    "id": 21,
+    "id": 22,
     "original_text": "Blue Light",
     "confidence": 0.9712684750556946,
     "bbox": [
@@ -1342,9 +1403,9 @@
     "is_bold": true
   },
   {
-    "id": 22,
+    "id": 23,
     "original_text": "Mocha Mousse Ultimate Gray As Per Requirement",
-    "confidence": 0.9620740413665771,
+    "confidence": 0.9617411494255066,
     "bbox": [
       [
         387.0,
@@ -1403,7 +1464,7 @@
     "is_bold": false
   },
   {
-    "id": 23,
+    "id": 24,
     "original_text": "Yards",
     "confidence": 0.9979531168937683,
     "bbox": [
@@ -1464,93 +1525,32 @@
     "is_bold": false
   },
   {
-    "id": 24,
-    "original_text": "Thread:100%Polyester",
-    "confidence": 0.9773759841918945,
-    "bbox": [
-      [
-        16.0,
-        148.0
-      ],
-      [
-        128.0,
-        148.0
-      ],
-      [
-        128.0,
-        160.0
-      ],
-      [
-        16.0,
-        160.0
-      ]
-    ],
-    "rect_xywh": [
-      16,
-      148,
-      112,
-      12
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      97,
-      97,
-      97
-    ],
-    "text_color_rgb": [
-      97,
-      97,
-      97
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      16,
-      148,
-      112,
-      12
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
     "id": 25,
-    "original_text": "All Seams",
-    "confidence": 0.9008340835571289,
+    "original_text": "Thread:100%Polyester",
+    "confidence": 0.9754122495651245,
     "bbox": [
       [
-        264.0,
-        146.0
+        16.0,
+        148.0
       ],
       [
-        314.0,
-        146.0
+        128.0,
+        148.0
       ],
       [
-        314.0,
+        128.0,
         160.0
       ],
       [
-        264.0,
+        16.0,
         160.0
       ]
     ],
     "rect_xywh": [
-      264,
-      146,
-      50,
-      14
+      16,
+      148,
+      112,
+      12
     ],
     "region": "table",
     "group_id": null,
@@ -1560,14 +1560,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      115,
-      116,
-      118
+      97,
+      97,
+      97
     ],
     "text_color_rgb": [
-      118,
-      116,
-      115
+      97,
+      97,
+      97
     ],
     "best_text_color_rgb": [
       0,
@@ -1577,16 +1577,77 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      264,
-      146,
-      50,
-      14
+      16,
+      148,
+      112,
+      12
     ],
     "align": "center",
     "is_bold": true
   },
   {
     "id": 26,
+    "original_text": "All Seams",
+    "confidence": 0.8328448534011841,
+    "bbox": [
+      [
+        264.0,
+        145.0
+      ],
+      [
+        314.0,
+        148.0
+      ],
+      [
+        314.0,
+        162.0
+      ],
+      [
+        263.0,
+        159.0
+      ]
+    ],
+    "rect_xywh": [
+      263,
+      145,
+      51,
+      17
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      109,
+      111,
+      113
+    ],
+    "text_color_rgb": [
+      113,
+      111,
+      109
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      263,
+      145,
+      51,
+      17
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 27,
     "original_text": "DTM",
     "confidence": 0.9962666630744934,
     "bbox": [
@@ -1647,20 +1708,20 @@
     "is_bold": true
   },
   {
-    "id": 27,
+    "id": 28,
     "original_text": "DTM",
-    "confidence": 0.993756115436554,
+    "confidence": 0.9950475096702576,
     "bbox": [
       [
         411.0,
         146.0
       ],
       [
-        438.0,
+        436.0,
         146.0
       ],
       [
-        438.0,
+        436.0,
         160.0
       ],
       [
@@ -1671,7 +1732,7 @@
     "rect_xywh": [
       411,
       146,
-      27,
+      25,
       14
     ],
     "region": "table",
@@ -1682,14 +1743,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      99,
-      99,
-      99
+      95,
+      95,
+      95
     ],
     "text_color_rgb": [
-      99,
-      99,
-      99
+      95,
+      95,
+      95
     ],
     "best_text_color_rgb": [
       0,
@@ -1701,14 +1762,14 @@
     "render_rect_xywh": [
       411,
       146,
-      27,
+      25,
       14
     ],
     "align": "center",
-    "is_bold": false
+    "is_bold": true
   },
   {
-    "id": 28,
+    "id": 29,
     "original_text": "DTM",
     "confidence": 0.9890865683555603,
     "bbox": [
@@ -1769,7 +1830,7 @@
     "is_bold": true
   },
   {
-    "id": 29,
+    "id": 30,
     "original_text": "As Per Requirement",
     "confidence": 0.9596989750862122,
     "bbox": [
@@ -1830,9 +1891,9 @@
     "is_bold": false
   },
   {
-    "id": 30,
+    "id": 31,
     "original_text": "As Per Requirement",
-    "confidence": 0.9553733468055725,
+    "confidence": 0.9535487294197083,
     "bbox": [
       [
         686.0,
@@ -1891,7 +1952,68 @@
     "is_bold": true
   },
   {
-    "id": 31,
+    "id": 32,
+    "original_text": "JIEW",
+    "confidence": 0.737835705280304,
+    "bbox": [
+      [
+        1099.0,
+        147.0
+      ],
+      [
+        1132.0,
+        152.0
+      ],
+      [
+        1130.0,
+        166.0
+      ],
+      [
+        1097.0,
+        161.0
+      ]
+    ],
+    "rect_xywh": [
+      1097,
+      147,
+      35,
+      19
+    ],
+    "region": "image",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "image_region_protect",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      18,
+      24,
+      31
+    ],
+    "text_color_rgb": [
+      31,
+      24,
+      18
+    ],
+    "best_text_color_rgb": [
+      255,
+      255,
+      255
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      1097,
+      147,
+      35,
+      19
+    ],
+    "align": "center",
+    "is_bold": false
+  },
+  {
+    "id": 33,
     "original_text": "Piping Cord:1/8,100% Hemp",
     "confidence": 0.9367324113845825,
     "bbox": [
@@ -1952,9 +2074,9 @@
     "is_bold": true
   },
   {
-    "id": 32,
+    "id": 34,
     "original_text": "Armholes",
-    "confidence": 0.9905417561531067,
+    "confidence": 0.9898049831390381,
     "bbox": [
       [
         263.0,
@@ -1966,18 +2088,18 @@
       ],
       [
         314.0,
-        177.0
+        175.0
       ],
       [
         263.0,
-        177.0
+        175.0
       ]
     ],
     "rect_xywh": [
       263,
       163,
       51,
-      14
+      12
     ],
     "region": "table",
     "group_id": null,
@@ -1987,14 +2109,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      110,
-      110,
-      110
+      112,
+      112,
+      112
     ],
     "text_color_rgb": [
-      110,
-      110,
-      110
+      112,
+      112,
+      112
     ],
     "best_text_color_rgb": [
       0,
@@ -2007,13 +2129,13 @@
       263,
       163,
       51,
-      14
+      12
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 33,
+    "id": 35,
     "original_text": "Beige",
     "confidence": 0.9960224032402039,
     "bbox": [
@@ -2074,7 +2196,7 @@
     "is_bold": true
   },
   {
-    "id": 34,
+    "id": 36,
     "original_text": "Beige",
     "confidence": 0.9962528347969055,
     "bbox": [
@@ -2135,7 +2257,7 @@
     "is_bold": true
   },
   {
-    "id": 35,
+    "id": 37,
     "original_text": "Beige",
     "confidence": 0.9926652908325195,
     "bbox": [
@@ -2196,9 +2318,9 @@
     "is_bold": true
   },
   {
-    "id": 36,
+    "id": 38,
     "original_text": "As Per Requirement",
-    "confidence": 0.9661831259727478,
+    "confidence": 0.9653358459472656,
     "bbox": [
       [
         530.0,
@@ -2257,7 +2379,7 @@
     "is_bold": true
   },
   {
-    "id": 37,
+    "id": 39,
     "original_text": "Yards",
     "confidence": 0.9979652166366577,
     "bbox": [
@@ -2318,7 +2440,7 @@
     "is_bold": true
   },
   {
-    "id": 38,
+    "id": 40,
     "original_text": "Interfacing:Fusable Light Weight",
     "confidence": 0.9780884385108948,
     "bbox": [
@@ -2379,7 +2501,7 @@
     "is_bold": true
   },
   {
-    "id": 39,
+    "id": 41,
     "original_text": "Back Neck",
     "confidence": 0.9480507373809814,
     "bbox": [
@@ -2440,7 +2562,7 @@
     "is_bold": true
   },
   {
-    "id": 40,
+    "id": 42,
     "original_text": "White",
     "confidence": 0.9735075831413269,
     "bbox": [
@@ -2501,7 +2623,7 @@
     "is_bold": true
   },
   {
-    "id": 41,
+    "id": 43,
     "original_text": "Black",
     "confidence": 0.996407151222229,
     "bbox": [
@@ -2562,7 +2684,7 @@
     "is_bold": true
   },
   {
-    "id": 42,
+    "id": 44,
     "original_text": "Black",
     "confidence": 0.9964186549186707,
     "bbox": [
@@ -2623,20 +2745,20 @@
     "is_bold": true
   },
   {
-    "id": 43,
+    "id": 45,
     "original_text": "As Per Requirement",
-    "confidence": 0.9617431163787842,
+    "confidence": 0.9746348857879639,
     "bbox": [
       [
         529.0,
         176.0
       ],
       [
-        624.0,
+        622.0,
         178.0
       ],
       [
-        623.0,
+        622.0,
         192.0
       ],
       [
@@ -2647,7 +2769,7 @@
     "rect_xywh": [
       529,
       176,
-      95,
+      93,
       16
     ],
     "region": "table",
@@ -2658,14 +2780,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      88,
-      88,
-      88
+      90,
+      90,
+      90
     ],
     "text_color_rgb": [
-      88,
-      88,
-      88
+      90,
+      90,
+      90
     ],
     "best_text_color_rgb": [
       0,
@@ -2677,27 +2799,27 @@
     "render_rect_xywh": [
       529,
       176,
-      95,
+      93,
       16
     ],
     "align": "center",
     "is_bold": false
   },
   {
-    "id": 44,
-    "original_text": "Yards",
-    "confidence": 0.5871328711509705,
+    "id": 46,
+    "original_text": "Yaars",
+    "confidence": 0.5779237151145935,
     "bbox": [
       [
         718.0,
         178.0
       ],
       [
-        751.0,
+        749.0,
         178.0
       ],
       [
-        751.0,
+        749.0,
         192.0
       ],
       [
@@ -2708,7 +2830,7 @@
     "rect_xywh": [
       718,
       178,
-      33,
+      31,
       14
     ],
     "region": "table",
@@ -2719,14 +2841,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      98,
-      98,
-      98
+      99,
+      99,
+      99
     ],
     "text_color_rgb": [
-      98,
-      98,
-      98
+      99,
+      99,
+      99
     ],
     "best_text_color_rgb": [
       0,
@@ -2738,16 +2860,77 @@
     "render_rect_xywh": [
       718,
       178,
-      33,
+      31,
       14
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 45,
+    "id": 47,
+    "original_text": "OFHEAD",
+    "confidence": 0.9614460468292236,
+    "bbox": [
+      [
+        1062.0,
+        176.0
+      ],
+      [
+        1130.0,
+        183.0
+      ],
+      [
+        1128.0,
+        206.0
+      ],
+      [
+        1059.0,
+        198.0
+      ]
+    ],
+    "rect_xywh": [
+      1059,
+      176,
+      71,
+      30
+    ],
+    "region": "image",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "image_region_protect",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      18,
+      26,
+      29
+    ],
+    "text_color_rgb": [
+      29,
+      26,
+      18
+    ],
+    "best_text_color_rgb": [
+      255,
+      255,
+      255
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      1059,
+      176,
+      71,
+      30
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 48,
     "original_text": "Zipper#5 Close End with Auto-Lock Slider",
-    "confidence": 0.9584783315658569,
+    "confidence": 0.9561120867729187,
     "bbox": [
       [
         16.0,
@@ -2806,32 +2989,32 @@
     "is_bold": true
   },
   {
-    "id": 46,
+    "id": 49,
     "original_text": "CB",
-    "confidence": 0.9822119474411011,
+    "confidence": 0.9857203960418701,
     "bbox": [
       [
         279.0,
         193.0
       ],
       [
-        303.0,
+        302.0,
         193.0
       ],
       [
-        303.0,
-        208.0
+        302.0,
+        207.0
       ],
       [
         279.0,
-        208.0
+        207.0
       ]
     ],
     "rect_xywh": [
       279,
       193,
-      24,
-      15
+      23,
+      14
     ],
     "region": "table",
     "group_id": null,
@@ -2841,14 +3024,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      105,
-      105,
-      105
+      106,
+      106,
+      106
     ],
     "text_color_rgb": [
-      105,
-      105,
-      105
+      106,
+      106,
+      106
     ],
     "best_text_color_rgb": [
       0,
@@ -2860,14 +3043,14 @@
     "render_rect_xywh": [
       279,
       193,
-      24,
-      15
+      23,
+      14
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 47,
+    "id": 50,
     "original_text": "YKK:316",
     "confidence": 0.9447412490844727,
     "bbox": [
@@ -2928,7 +3111,7 @@
     "is_bold": true
   },
   {
-    "id": 48,
+    "id": 51,
     "original_text": "YKK:366",
     "confidence": 0.9452683329582214,
     "bbox": [
@@ -2989,7 +3172,7 @@
     "is_bold": true
   },
   {
-    "id": 49,
+    "id": 52,
     "original_text": "YKK:189",
     "confidence": 0.9407688975334167,
     "bbox": [
@@ -3050,68 +3233,7 @@
     "is_bold": true
   },
   {
-    "id": 50,
-    "original_text": "1",
-    "confidence": 0.9489167332649231,
-    "bbox": [
-      [
-        572.0,
-        192.0
-      ],
-      [
-        582.0,
-        195.0
-      ],
-      [
-        578.0,
-        208.0
-      ],
-      [
-        568.0,
-        204.0
-      ]
-    ],
-    "rect_xywh": [
-      568,
-      192,
-      14,
-      16
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      90,
-      90,
-      90
-    ],
-    "text_color_rgb": [
-      90,
-      90,
-      90
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      568,
-      192,
-      14,
-      16
-    ],
-    "align": "center",
-    "is_bold": false
-  },
-  {
-    "id": 51,
+    "id": 53,
     "original_text": "18L",
     "confidence": 0.9697659611701965,
     "bbox": [
@@ -3172,7 +3294,7 @@
     "is_bold": false
   },
   {
-    "id": 52,
+    "id": 54,
     "original_text": "Care and Content Label: 100% Hemp",
     "confidence": 0.982825517654419,
     "bbox": [
@@ -3233,7 +3355,7 @@
     "is_bold": true
   },
   {
-    "id": 53,
+    "id": 55,
     "original_text": "4From Hem",
     "confidence": 0.9709327220916748,
     "bbox": [
@@ -3294,7 +3416,7 @@
     "is_bold": true
   },
   {
-    "id": 54,
+    "id": 56,
     "original_text": "Natural",
     "confidence": 0.9840500950813293,
     "bbox": [
@@ -3355,7 +3477,7 @@
     "is_bold": true
   },
   {
-    "id": 55,
+    "id": 57,
     "original_text": "Natural",
     "confidence": 0.9933508038520813,
     "bbox": [
@@ -3416,7 +3538,7 @@
     "is_bold": true
   },
   {
-    "id": 56,
+    "id": 58,
     "original_text": "Natural",
     "confidence": 0.9947239756584167,
     "bbox": [
@@ -3477,7 +3599,7 @@
     "is_bold": true
   },
   {
-    "id": 57,
+    "id": 59,
     "original_text": "1",
     "confidence": 0.9963563680648804,
     "bbox": [
@@ -3538,7 +3660,7 @@
     "is_bold": true
   },
   {
-    "id": 58,
+    "id": 60,
     "original_text": "Each",
     "confidence": 0.998177707195282,
     "bbox": [
@@ -3599,129 +3721,129 @@
     "is_bold": true
   },
   {
-    "id": 59,
-    "original_text": "Main Label:Hemp Screen Printed Logo",
-    "confidence": 0.9457877278327942,
-    "bbox": [
-      [
-        16.0,
-        225.0
-      ],
-      [
-        199.0,
-        225.0
-      ],
-      [
-        199.0,
-        238.0
-      ],
-      [
-        16.0,
-        238.0
-      ]
-    ],
-    "rect_xywh": [
-      16,
-      225,
-      183,
-      13
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      94,
-      94,
-      94
-    ],
-    "text_color_rgb": [
-      94,
-      94,
-      94
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      16,
-      225,
-      183,
-      13
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
-    "id": 60,
-    "original_text": "CB",
-    "confidence": 0.584699273109436,
-    "bbox": [
-      [
-        281.0,
-        227.0
-      ],
-      [
-        299.0,
-        227.0
-      ],
-      [
-        299.0,
-        239.0
-      ],
-      [
-        281.0,
-        239.0
-      ]
-    ],
-    "rect_xywh": [
-      281,
-      227,
-      18,
-      12
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      122,
-      122,
-      122
-    ],
-    "text_color_rgb": [
-      122,
-      122,
-      122
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      281,
-      227,
-      18,
-      12
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
     "id": 61,
+    "original_text": "Main Label:Hemp Screen Printed Logo",
+    "confidence": 0.9331076741218567,
+    "bbox": [
+      [
+        16.0,
+        225.0
+      ],
+      [
+        199.0,
+        225.0
+      ],
+      [
+        199.0,
+        238.0
+      ],
+      [
+        16.0,
+        238.0
+      ]
+    ],
+    "rect_xywh": [
+      16,
+      225,
+      183,
+      13
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      94,
+      94,
+      94
+    ],
+    "text_color_rgb": [
+      94,
+      94,
+      94
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      16,
+      225,
+      183,
+      13
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 62,
+    "original_text": "CB",
+    "confidence": 0.9913404583930969,
+    "bbox": [
+      [
+        281.0,
+        224.0
+      ],
+      [
+        299.0,
+        224.0
+      ],
+      [
+        299.0,
+        239.0
+      ],
+      [
+        281.0,
+        239.0
+      ]
+    ],
+    "rect_xywh": [
+      281,
+      224,
+      18,
+      15
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      134,
+      134,
+      134
+    ],
+    "text_color_rgb": [
+      134,
+      134,
+      134
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      281,
+      224,
+      18,
+      15
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 63,
     "original_text": "Natural",
     "confidence": 0.9933932423591614,
     "bbox": [
@@ -3782,7 +3904,7 @@
     "is_bold": true
   },
   {
-    "id": 62,
+    "id": 64,
     "original_text": "Natural",
     "confidence": 0.9938051104545593,
     "bbox": [
@@ -3843,7 +3965,7 @@
     "is_bold": true
   },
   {
-    "id": 63,
+    "id": 65,
     "original_text": "Natural",
     "confidence": 0.9937962293624878,
     "bbox": [
@@ -3904,7 +4026,7 @@
     "is_bold": true
   },
   {
-    "id": 64,
+    "id": 66,
     "original_text": "1",
     "confidence": 0.799804151058197,
     "bbox": [
@@ -3965,7 +4087,7 @@
     "is_bold": false
   },
   {
-    "id": 65,
+    "id": 67,
     "original_text": "Each",
     "confidence": 0.9989768266677856,
     "bbox": [
@@ -4026,9 +4148,9 @@
     "is_bold": true
   },
   {
-    "id": 66,
+    "id": 68,
     "original_text": "Size Label:Hemp Screen Printed Logo",
-    "confidence": 0.9471627473831177,
+    "confidence": 0.9491302371025085,
     "bbox": [
       [
         16.0,
@@ -4087,7 +4209,7 @@
     "is_bold": true
   },
   {
-    "id": 67,
+    "id": 69,
     "original_text": "CB",
     "confidence": 0.987308144569397,
     "bbox": [
@@ -4148,7 +4270,7 @@
     "is_bold": true
   },
   {
-    "id": 68,
+    "id": 70,
     "original_text": "Natural",
     "confidence": 0.9948140978813171,
     "bbox": [
@@ -4209,7 +4331,7 @@
     "is_bold": true
   },
   {
-    "id": 69,
+    "id": 71,
     "original_text": "Natural",
     "confidence": 0.9931808710098267,
     "bbox": [
@@ -4270,7 +4392,7 @@
     "is_bold": true
   },
   {
-    "id": 70,
+    "id": 72,
     "original_text": "Natural",
     "confidence": 0.993323028087616,
     "bbox": [
@@ -4331,7 +4453,7 @@
     "is_bold": true
   },
   {
-    "id": 71,
+    "id": 73,
     "original_text": "1",
     "confidence": 0.997191846370697,
     "bbox": [
@@ -4392,129 +4514,129 @@
     "is_bold": false
   },
   {
-    "id": 72,
-    "original_text": "Each",
-    "confidence": 0.9991284012794495,
-    "bbox": [
-      [
-        722.0,
-        240.0
-      ],
-      [
-        748.0,
-        240.0
-      ],
-      [
-        748.0,
-        255.0
-      ],
-      [
-        722.0,
-        255.0
-      ]
-    ],
-    "rect_xywh": [
-      722,
-      240,
-      26,
-      15
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      117,
-      117,
-      117
-    ],
-    "text_color_rgb": [
-      117,
-      117,
-      117
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      722,
-      240,
-      26,
-      15
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
-    "id": 73,
-    "original_text": "Hang Tag: 100% Recycled Paper",
-    "confidence": 0.9523473381996155,
-    "bbox": [
-      [
-        15.0,
-        255.0
-      ],
-      [
-        170.0,
-        255.0
-      ],
-      [
-        170.0,
-        272.0
-      ],
-      [
-        15.0,
-        272.0
-      ]
-    ],
-    "rect_xywh": [
-      15,
-      255,
-      155,
-      17
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      106,
-      106,
-      106
-    ],
-    "text_color_rgb": [
-      106,
-      106,
-      106
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      15,
-      255,
-      155,
-      17
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
     "id": 74,
+    "original_text": "Each",
+    "confidence": 0.9987671971321106,
+    "bbox": [
+      [
+        722.0,
+        240.0
+      ],
+      [
+        748.0,
+        240.0
+      ],
+      [
+        748.0,
+        254.0
+      ],
+      [
+        722.0,
+        254.0
+      ]
+    ],
+    "rect_xywh": [
+      722,
+      240,
+      26,
+      14
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      107,
+      107,
+      107
+    ],
+    "text_color_rgb": [
+      107,
+      107,
+      107
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      722,
+      240,
+      26,
+      14
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 75,
+    "original_text": "Hang Tag: 100% Recycled Paper",
+    "confidence": 0.9704415798187256,
+    "bbox": [
+      [
+        15.0,
+        255.0
+      ],
+      [
+        170.0,
+        255.0
+      ],
+      [
+        170.0,
+        272.0
+      ],
+      [
+        15.0,
+        272.0
+      ]
+    ],
+    "rect_xywh": [
+      15,
+      255,
+      155,
+      17
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      106,
+      106,
+      106
+    ],
+    "text_color_rgb": [
+      106,
+      106,
+      106
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      15,
+      255,
+      155,
+      17
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 76,
     "original_text": "Back Neck",
     "confidence": 0.953597903251648,
     "bbox": [
@@ -4575,7 +4697,7 @@
     "is_bold": true
   },
   {
-    "id": 75,
+    "id": 77,
     "original_text": "White",
     "confidence": 0.9989185333251953,
     "bbox": [
@@ -4636,7 +4758,7 @@
     "is_bold": true
   },
   {
-    "id": 76,
+    "id": 78,
     "original_text": "White",
     "confidence": 0.9974839091300964,
     "bbox": [
@@ -4697,7 +4819,7 @@
     "is_bold": true
   },
   {
-    "id": 77,
+    "id": 79,
     "original_text": "White",
     "confidence": 0.9988591074943542,
     "bbox": [
@@ -4758,68 +4880,7 @@
     "is_bold": false
   },
   {
-    "id": 78,
-    "original_text": "1",
-    "confidence": 0.996866762638092,
-    "bbox": [
-      [
-        571.0,
-        257.0
-      ],
-      [
-        581.0,
-        257.0
-      ],
-      [
-        581.0,
-        269.0
-      ],
-      [
-        571.0,
-        269.0
-      ]
-    ],
-    "rect_xywh": [
-      571,
-      257,
-      10,
-      12
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      87,
-      87,
-      87
-    ],
-    "text_color_rgb": [
-      87,
-      87,
-      87
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      571,
-      257,
-      10,
-      12
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
-    "id": 79,
+    "id": 80,
     "original_text": "Each",
     "confidence": 0.9987157583236694,
     "bbox": [
@@ -4880,92 +4941,31 @@
     "is_bold": true
   },
   {
-    "id": 80,
-    "original_text": "Price Tag:100% Recycled Paper",
-    "confidence": 0.9363866448402405,
-    "bbox": [
-      [
-        16.0,
-        273.0
-      ],
-      [
-        168.0,
-        273.0
-      ],
-      [
-        168.0,
-        285.0
-      ],
-      [
-        16.0,
-        285.0
-      ]
-    ],
-    "rect_xywh": [
-      16,
-      273,
-      152,
-      12
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      103,
-      103,
-      103
-    ],
-    "text_color_rgb": [
-      103,
-      103,
-      103
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      16,
-      273,
-      152,
-      12
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
     "id": 81,
-    "original_text": "Back Neck",
-    "confidence": 0.9515078067779541,
+    "original_text": "Price Tag:100%Recycled Paper",
+    "confidence": 0.9519969820976257,
     "bbox": [
       [
-        262.0,
+        16.0,
         273.0
       ],
       [
-        317.0,
+        168.0,
         273.0
       ],
       [
-        317.0,
+        168.0,
         285.0
       ],
       [
-        262.0,
+        16.0,
         285.0
       ]
     ],
     "rect_xywh": [
-      262,
+      16,
       273,
-      55,
+      152,
       12
     ],
     "region": "table",
@@ -4976,14 +4976,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      100,
-      100,
-      100
+      103,
+      103,
+      103
     ],
     "text_color_rgb": [
-      100,
-      100,
-      100
+      103,
+      103,
+      103
     ],
     "best_text_color_rgb": [
       0,
@@ -4993,9 +4993,9 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      262,
+      16,
       273,
-      55,
+      152,
       12
     ],
     "align": "center",
@@ -5003,31 +5003,31 @@
   },
   {
     "id": 82,
-    "original_text": "White",
-    "confidence": 0.9975733757019043,
+    "original_text": "Back Neck",
+    "confidence": 0.9496468305587769,
     "bbox": [
       [
-        339.0,
-        269.0
+        262.0,
+        273.0
       ],
       [
-        371.0,
-        272.0
+        315.0,
+        273.0
       ],
       [
-        369.0,
-        287.0
+        315.0,
+        285.0
       ],
       [
-        337.0,
-        284.0
+        262.0,
+        285.0
       ]
     ],
     "rect_xywh": [
-      337,
-      269,
-      34,
-      18
+      262,
+      273,
+      53,
+      12
     ],
     "region": "table",
     "group_id": null,
@@ -5037,14 +5037,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      125,
-      127,
-      129
+      102,
+      102,
+      102
     ],
     "text_color_rgb": [
-      129,
-      127,
-      125
+      102,
+      102,
+      102
     ],
     "best_text_color_rgb": [
       0,
@@ -5054,10 +5054,10 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      337,
-      269,
-      34,
-      18
+      262,
+      273,
+      53,
+      12
     ],
     "align": "center",
     "is_bold": true
@@ -5065,30 +5065,30 @@
   {
     "id": 83,
     "original_text": "White",
-    "confidence": 0.9969227910041809,
+    "confidence": 0.9971206784248352,
     "bbox": [
       [
-        408.0,
-        269.0
-      ],
-      [
-        439.0,
+        339.0,
         272.0
       ],
       [
-        438.0,
+        370.0,
+        272.0
+      ],
+      [
+        370.0,
         287.0
       ],
       [
-        406.0,
-        284.0
+        339.0,
+        287.0
       ]
     ],
     "rect_xywh": [
-      406,
-      269,
-      33,
-      18
+      339,
+      272,
+      31,
+      15
     ],
     "region": "table",
     "group_id": null,
@@ -5098,14 +5098,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      128,
-      131,
-      134
+      108,
+      111,
+      113
     ],
     "text_color_rgb": [
-      134,
-      131,
-      128
+      113,
+      111,
+      108
     ],
     "best_text_color_rgb": [
       0,
@@ -5115,10 +5115,10 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      406,
-      269,
-      33,
-      18
+      339,
+      272,
+      31,
+      15
     ],
     "align": "center",
     "is_bold": true
@@ -5126,28 +5126,28 @@
   {
     "id": 84,
     "original_text": "White",
-    "confidence": 0.9973769187927246,
+    "confidence": 0.9967178106307983,
     "bbox": [
       [
-        479.0,
-        269.0
+        408.0,
+        270.0
       ],
       [
-        510.0,
-        272.0
+        439.0,
+        273.0
       ],
       [
-        509.0,
-        287.0
+        438.0,
+        288.0
       ],
       [
-        477.0,
-        284.0
+        406.0,
+        285.0
       ]
     ],
     "rect_xywh": [
-      477,
-      269,
+      406,
+      270,
       33,
       18
     ],
@@ -5159,14 +5159,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      128,
-      128,
-      128
+      117,
+      120,
+      123
     ],
     "text_color_rgb": [
-      128,
-      128,
-      128
+      123,
+      120,
+      117
     ],
     "best_text_color_rgb": [
       0,
@@ -5176,8 +5176,8 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      477,
-      269,
+      406,
+      270,
       33,
       18
     ],
@@ -5186,6 +5186,67 @@
   },
   {
     "id": 85,
+    "original_text": "White",
+    "confidence": 0.997269332408905,
+    "bbox": [
+      [
+        479.0,
+        272.0
+      ],
+      [
+        510.0,
+        272.0
+      ],
+      [
+        510.0,
+        287.0
+      ],
+      [
+        479.0,
+        287.0
+      ]
+    ],
+    "rect_xywh": [
+      479,
+      272,
+      31,
+      15
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      112,
+      112,
+      112
+    ],
+    "text_color_rgb": [
+      112,
+      112,
+      112
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      479,
+      272,
+      31,
+      15
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 86,
     "original_text": "1",
     "confidence": 0.9949853420257568,
     "bbox": [
@@ -5246,7 +5307,7 @@
     "is_bold": true
   },
   {
-    "id": 86,
+    "id": 87,
     "original_text": "Each",
     "confidence": 0.9986861944198608,
     "bbox": [
@@ -5307,93 +5368,32 @@
     "is_bold": true
   },
   {
-    "id": 87,
-    "original_text": "Swift Tack:1,100% Recycled Polypropylene",
-    "confidence": 0.9563291668891907,
-    "bbox": [
-      [
-        16.0,
-        289.0
-      ],
-      [
-        226.0,
-        289.0
-      ],
-      [
-        226.0,
-        302.0
-      ],
-      [
-        16.0,
-        302.0
-      ]
-    ],
-    "rect_xywh": [
-      16,
-      289,
-      210,
-      13
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      103,
-      103,
-      103
-    ],
-    "text_color_rgb": [
-      103,
-      103,
-      103
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      16,
-      289,
-      210,
-      13
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
     "id": 88,
-    "original_text": "Back Neck",
-    "confidence": 0.9603500366210938,
+    "original_text": "Swift Tack: 1, 100% Recycled Polypropylene",
+    "confidence": 0.9594295024871826,
     "bbox": [
       [
-        261.0,
-        288.0
+        15.0,
+        285.0
       ],
       [
-        318.0,
-        288.0
+        226.0,
+        287.0
       ],
       [
-        318.0,
-        302.0
+        226.0,
+        303.0
       ],
       [
-        261.0,
+        15.0,
         302.0
       ]
     ],
     "rect_xywh": [
-      261,
-      288,
-      57,
-      14
+      15,
+      285,
+      211,
+      18
     ],
     "region": "table",
     "group_id": null,
@@ -5403,14 +5403,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      115,
-      116,
-      117
+      99,
+      99,
+      99
     ],
     "text_color_rgb": [
-      117,
-      116,
-      115
+      99,
+      99,
+      99
     ],
     "best_text_color_rgb": [
       0,
@@ -5420,16 +5420,77 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      261,
-      288,
-      57,
-      14
+      15,
+      285,
+      211,
+      18
     ],
     "align": "center",
     "is_bold": true
   },
   {
     "id": 89,
+    "original_text": "Back Neck",
+    "confidence": 0.9598106741905212,
+    "bbox": [
+      [
+        261.0,
+        288.0
+      ],
+      [
+        317.0,
+        288.0
+      ],
+      [
+        317.0,
+        302.0
+      ],
+      [
+        261.0,
+        302.0
+      ]
+    ],
+    "rect_xywh": [
+      261,
+      288,
+      56,
+      14
+    ],
+    "region": "table",
+    "group_id": null,
+    "action": "skipped",
+    "translated_text": "",
+    "reason": "table_handled_by_cells_skip_duplicate",
+    "group_translated_text": "",
+    "group_render_rect_xywh": null,
+    "text_color_bgr": [
+      114,
+      115,
+      116
+    ],
+    "text_color_rgb": [
+      116,
+      115,
+      114
+    ],
+    "best_text_color_rgb": [
+      0,
+      0,
+      0
+    ],
+    "text_color_mode": "estimated",
+    "color_reason": "kmeans_color",
+    "render_rect_xywh": [
+      261,
+      288,
+      56,
+      14
+    ],
+    "align": "center",
+    "is_bold": true
+  },
+  {
+    "id": 90,
     "original_text": "Clear",
     "confidence": 0.9959920048713684,
     "bbox": [
@@ -5490,7 +5551,7 @@
     "is_bold": true
   },
   {
-    "id": 90,
+    "id": 91,
     "original_text": "Clear",
     "confidence": 0.9966970682144165,
     "bbox": [
@@ -5551,93 +5612,32 @@
     "is_bold": true
   },
   {
-    "id": 91,
-    "original_text": "Clear",
-    "confidence": 0.9947949647903442,
-    "bbox": [
-      [
-        480.0,
-        288.0
-      ],
-      [
-        510.0,
-        288.0
-      ],
-      [
-        510.0,
-        302.0
-      ],
-      [
-        480.0,
-        302.0
-      ]
-    ],
-    "rect_xywh": [
-      480,
-      288,
-      30,
-      14
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      111,
-      111,
-      111
-    ],
-    "text_color_rgb": [
-      111,
-      111,
-      111
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      480,
-      288,
-      30,
-      14
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
     "id": 92,
-    "original_text": "1",
-    "confidence": 0.9948959946632385,
+    "original_text": "Clear",
+    "confidence": 0.9944685697555542,
     "bbox": [
       [
-        570.0,
-        289.0
+        480.0,
+        288.0
       ],
       [
-        582.0,
-        289.0
+        509.0,
+        288.0
       ],
       [
-        582.0,
+        509.0,
         302.0
       ],
       [
-        570.0,
+        480.0,
         302.0
       ]
     ],
     "rect_xywh": [
-      570,
-      289,
-      12,
-      13
+      480,
+      288,
+      29,
+      14
     ],
     "region": "table",
     "group_id": null,
@@ -5647,14 +5647,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      92,
-      92,
-      92
+      109,
+      109,
+      109
     ],
     "text_color_rgb": [
-      92,
-      92,
-      92
+      109,
+      109,
+      109
     ],
     "best_text_color_rgb": [
       0,
@@ -5664,10 +5664,10 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      570,
-      289,
-      12,
-      13
+      480,
+      288,
+      29,
+      14
     ],
     "align": "center",
     "is_bold": true
@@ -6102,7 +6102,7 @@
   {
     "id": 100,
     "original_text": "Tissue Paper100% Recycled Paper",
-    "confidence": 0.9571722149848938,
+    "confidence": 0.9564922451972961,
     "bbox": [
       [
         15.0,
@@ -6224,10 +6224,10 @@
   {
     "id": 102,
     "original_text": "Beige",
-    "confidence": 0.9960182905197144,
+    "confidence": 0.9972885251045227,
     "bbox": [
       [
-        340.0,
+        342.0,
         320.0
       ],
       [
@@ -6239,14 +6239,14 @@
         334.0
       ],
       [
-        340.0,
+        342.0,
         334.0
       ]
     ],
     "rect_xywh": [
-      340,
+      342,
       320,
-      29,
+      27,
       14
     ],
     "region": "table",
@@ -6274,9 +6274,9 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      340,
+      342,
       320,
-      29,
+      27,
       14
     ],
     "align": "center",
@@ -6407,29 +6407,29 @@
   {
     "id": 105,
     "original_text": "As Per Requirement",
-    "confidence": 0.983313262462616,
+    "confidence": 0.9636701941490173,
     "bbox": [
       [
-        530.0,
+        531.0,
         320.0
       ],
       [
-        622.0,
+        621.0,
         320.0
       ],
       [
-        622.0,
+        621.0,
         333.0
       ],
       [
-        530.0,
+        531.0,
         333.0
       ]
     ],
     "rect_xywh": [
-      530,
+      531,
       320,
-      92,
+      90,
       13
     ],
     "region": "table",
@@ -6440,14 +6440,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      113,
-      113,
-      113
+      112,
+      112,
+      112
     ],
     "text_color_rgb": [
-      113,
-      113,
-      113
+      112,
+      112,
+      112
     ],
     "best_text_color_rgb": [
       0,
@@ -6457,9 +6457,9 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      530,
+      531,
       320,
-      92,
+      90,
       13
     ],
     "align": "center",
@@ -6528,31 +6528,31 @@
   },
   {
     "id": 107,
-    "original_text": "Packaging Desiccant:Micro-Pak Clay",
-    "confidence": 0.9577927589416504,
+    "original_text": "Packaging Desiccant: Micro-Pak Clay",
+    "confidence": 0.9424220323562622,
     "bbox": [
       [
         15.0,
-        334.0
+        335.0
       ],
       [
-        193.0,
-        336.0
+        195.0,
+        335.0
       ],
       [
-        193.0,
+        195.0,
         352.0
       ],
       [
         15.0,
-        350.0
+        352.0
       ]
     ],
     "rect_xywh": [
       15,
-      334,
-      178,
-      18
+      335,
+      180,
+      17
     ],
     "region": "table",
     "group_id": null,
@@ -6562,14 +6562,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      89,
-      90,
-      90
+      105,
+      106,
+      106
     ],
     "text_color_rgb": [
-      90,
-      90,
-      89
+      106,
+      106,
+      105
     ],
     "best_text_color_rgb": [
       0,
@@ -6580,9 +6580,9 @@
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
       15,
-      334,
-      178,
-      18
+      335,
+      180,
+      17
     ],
     "align": "center",
     "is_bold": false
@@ -6773,18 +6773,18 @@
   {
     "id": 111,
     "original_text": "N/A",
-    "confidence": 0.9978675842285156,
+    "confidence": 0.9984961152076721,
     "bbox": [
       [
         484.0,
         335.0
       ],
       [
-        506.0,
+        505.0,
         335.0
       ],
       [
-        506.0,
+        505.0,
         349.0
       ],
       [
@@ -6795,7 +6795,7 @@
     "rect_xywh": [
       484,
       335,
-      22,
+      21,
       14
     ],
     "region": "table",
@@ -6806,14 +6806,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      129,
-      129,
-      129
+      130,
+      130,
+      130
     ],
     "text_color_rgb": [
-      129,
-      129,
-      129
+      130,
+      130,
+      130
     ],
     "best_text_color_rgb": [
       0,
@@ -6825,7 +6825,7 @@
     "render_rect_xywh": [
       484,
       335,
-      22,
+      21,
       14
     ],
     "align": "center",
@@ -6833,67 +6833,6 @@
   },
   {
     "id": 112,
-    "original_text": "1",
-    "confidence": 0.9932960867881775,
-    "bbox": [
-      [
-        572.0,
-        339.0
-      ],
-      [
-        579.0,
-        339.0
-      ],
-      [
-        579.0,
-        346.0
-      ],
-      [
-        572.0,
-        346.0
-      ]
-    ],
-    "rect_xywh": [
-      572,
-      339,
-      7,
-      7
-    ],
-    "region": "table",
-    "group_id": null,
-    "action": "skipped",
-    "translated_text": "",
-    "reason": "table_handled_by_cells_skip_duplicate",
-    "group_translated_text": "",
-    "group_render_rect_xywh": null,
-    "text_color_bgr": [
-      79,
-      79,
-      79
-    ],
-    "text_color_rgb": [
-      79,
-      79,
-      79
-    ],
-    "best_text_color_rgb": [
-      0,
-      0,
-      0
-    ],
-    "text_color_mode": "estimated",
-    "color_reason": "kmeans_color",
-    "render_rect_xywh": [
-      572,
-      339,
-      7,
-      7
-    ],
-    "align": "center",
-    "is_bold": true
-  },
-  {
-    "id": 113,
     "original_text": "Each",
     "confidence": 0.9986764192581177,
     "bbox": [
@@ -6954,9 +6893,9 @@
     "is_bold": true
   },
   {
-    "id": 114,
+    "id": 113,
     "original_text": "Additional Notes & Comments:",
-    "confidence": 0.9566268920898438,
+    "confidence": 0.9663920402526855,
     "bbox": [
       [
         15.0,
@@ -6985,7 +6924,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "补充说明与评论:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -7015,32 +6954,32 @@
     "is_bold": false
   },
   {
-    "id": 115,
+    "id": 114,
     "original_text": "Design pack image",
-    "confidence": 0.9767147898674011,
+    "confidence": 0.9606385827064514,
     "bbox": [
       [
-        905.0,
-        379.0
-      ],
-      [
-        1096.0,
+        906.0,
         382.0
       ],
       [
-        1096.0,
-        403.0
+        1094.0,
+        382.0
       ],
       [
-        905.0,
-        400.0
+        1094.0,
+        399.0
+      ],
+      [
+        906.0,
+        399.0
       ]
     ],
     "rect_xywh": [
-      905,
-      379,
-      191,
-      24
+      906,
+      382,
+      188,
+      17
     ],
     "region": "other",
     "group_id": "other_p0",
@@ -7049,20 +6988,20 @@
     "reason": "cache_hit_merged",
     "group_translated_text": "设计包图像",
     "group_render_rect_xywh": [
-      905,
-      379,
-      191,
-      24
+      906,
+      382,
+      188,
+      17
     ],
     "text_color_bgr": [
-      39,
-      36,
-      29
+      47,
+      44,
+      38
     ],
     "text_color_rgb": [
-      29,
-      36,
-      39
+      38,
+      44,
+      47
     ],
     "best_text_color_rgb": [
       0,
@@ -7072,16 +7011,16 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      905,
-      379,
-      191,
-      24
+      906,
+      382,
+      188,
+      17
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 116,
+    "id": 115,
     "original_text": "USE HEAVY",
     "confidence": 0.943823516368866,
     "bbox": [
@@ -7112,7 +7051,7 @@
     "group_id": "drawing_p0",
     "action": "translated",
     "translated_text": "",
-    "reason": "translated_group_merged",
+    "reason": "cache_hit_merged",
     "group_translated_text": "所有明线缝纫均需使用粗线",
     "group_render_rect_xywh": [
       293,
@@ -7147,9 +7086,9 @@
     "is_bold": true
   },
   {
-    "id": 117,
+    "id": 116,
     "original_text": "THREAD FOR ALL",
-    "confidence": 0.9496698975563049,
+    "confidence": 0.944890022277832,
     "bbox": [
       [
         293.0,
@@ -7208,7 +7147,7 @@
     "is_bold": true
   },
   {
-    "id": 118,
+    "id": 117,
     "original_text": "SINGLE",
     "confidence": 0.9974457621574402,
     "bbox": [
@@ -7239,7 +7178,7 @@
     "group_id": "drawing_p1",
     "action": "translated",
     "translated_text": "",
-    "reason": "translated_group_merged",
+    "reason": "cache_hit_merged",
     "group_translated_text": "单针明线缝",
     "group_render_rect_xywh": [
       517,
@@ -7274,7 +7213,7 @@
     "is_bold": true
   },
   {
-    "id": 119,
+    "id": 118,
     "original_text": "NEEDLE",
     "confidence": 0.996636688709259,
     "bbox": [
@@ -7335,20 +7274,20 @@
     "is_bold": true
   },
   {
-    "id": 120,
+    "id": 119,
     "original_text": "ZIG ZAC",
-    "confidence": 0.9096274971961975,
+    "confidence": 0.9114474058151245,
     "bbox": [
       [
         734.0,
         422.0
       ],
       [
-        784.0,
+        783.0,
         422.0
       ],
       [
-        784.0,
+        783.0,
         434.0
       ],
       [
@@ -7359,7 +7298,7 @@
     "rect_xywh": [
       734,
       422,
-      50,
+      49,
       12
     ],
     "region": "drawing",
@@ -7367,22 +7306,22 @@
     "action": "translated",
     "translated_text": "",
     "reason": "translated_group_merged",
-    "group_translated_text": "之字形 顶端与底端连接",
+    "group_translated_text": "之字形 顶缝",
     "group_render_rect_xywh": [
-      723,
+      721,
       422,
       68,
-      29
+      27
     ],
     "text_color_bgr": [
-      101,
+      100,
       91,
       70
     ],
     "text_color_rgb": [
       70,
       91,
-      101
+      100
     ],
     "best_text_color_rgb": [
       0,
@@ -7394,14 +7333,14 @@
     "render_rect_xywh": [
       734,
       422,
-      50,
+      49,
       12
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 121,
+    "id": 120,
     "original_text": "TOPSTITCHING",
     "confidence": 0.9963946342468262,
     "bbox": [
@@ -7462,7 +7401,7 @@
     "is_bold": true
   },
   {
-    "id": 122,
+    "id": 121,
     "original_text": "TOPSTITCH",
     "confidence": 0.9974092841148376,
     "bbox": [
@@ -7523,32 +7462,32 @@
     "is_bold": true
   },
   {
-    "id": 123,
-    "original_text": "TOPSHITCH",
-    "confidence": 0.943531334400177,
+    "id": 122,
+    "original_text": "TOPSTITCH",
+    "confidence": 0.9372774958610535,
     "bbox": [
       [
-        723.0,
-        437.0
+        721.0,
+        436.0
       ],
       [
-        791.0,
-        437.0
+        789.0,
+        436.0
       ],
       [
-        791.0,
-        451.0
+        789.0,
+        449.0
       ],
       [
-        723.0,
-        451.0
+        721.0,
+        449.0
       ]
     ],
     "rect_xywh": [
-      723,
-      437,
+      721,
+      436,
       68,
-      14
+      13
     ],
     "region": "drawing",
     "group_id": "drawing_p2",
@@ -7559,12 +7498,12 @@
     "group_render_rect_xywh": null,
     "text_color_bgr": [
       102,
-      89,
-      60
+      88,
+      57
     ],
     "text_color_rgb": [
-      60,
-      89,
+      57,
+      88,
       102
     ],
     "best_text_color_rgb": [
@@ -7575,16 +7514,16 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      723,
-      437,
+      721,
+      436,
       68,
-      14
+      13
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 124,
+    "id": 123,
     "original_text": "Design",
     "confidence": 0.9280853271484375,
     "bbox": [
@@ -7615,7 +7554,7 @@
     "group_id": "drawing_p3",
     "action": "translated",
     "translated_text": "",
-    "reason": "translated_group_merged",
+    "reason": "cache_hit_merged",
     "group_translated_text": "设计包图像",
     "group_render_rect_xywh": [
       623,
@@ -7650,12 +7589,12 @@
     "is_bold": true
   },
   {
-    "id": 125,
+    "id": 124,
     "original_text": "pack",
-    "confidence": 0.9968453049659729,
+    "confidence": 0.9978607296943665,
     "bbox": [
       [
-        626.0,
+        627.0,
         486.0
       ],
       [
@@ -7667,14 +7606,14 @@
         496.0
       ],
       [
-        626.0,
+        627.0,
         496.0
       ]
     ],
     "rect_xywh": [
-      626,
+      627,
       486,
-      24,
+      23,
       10
     ],
     "region": "drawing",
@@ -7686,12 +7625,12 @@
     "group_render_rect_xywh": null,
     "text_color_bgr": [
       127,
-      116,
-      91
+      117,
+      94
     ],
     "text_color_rgb": [
-      91,
-      116,
+      94,
+      117,
       127
     ],
     "best_text_color_rgb": [
@@ -7702,29 +7641,29 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      626,
+      627,
       486,
-      24,
+      23,
       10
     ],
     "align": "center",
-    "is_bold": false
+    "is_bold": true
   },
   {
-    "id": 126,
+    "id": 125,
     "original_text": "image",
-    "confidence": 0.9992181658744812,
+    "confidence": 0.9991399645805359,
     "bbox": [
       [
         628.0,
         498.0
       ],
       [
-        655.0,
+        656.0,
         498.0
       ],
       [
-        655.0,
+        656.0,
         508.0
       ],
       [
@@ -7735,7 +7674,7 @@
     "rect_xywh": [
       628,
       498,
-      27,
+      28,
       10
     ],
     "region": "drawing",
@@ -7746,14 +7685,14 @@
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
-      101,
-      101,
-      101
+      84,
+      84,
+      84
     ],
     "text_color_rgb": [
-      101,
-      101,
-      101
+      84,
+      84,
+      84
     ],
     "best_text_color_rgb": [
       0,
@@ -7765,14 +7704,14 @@
     "render_rect_xywh": [
       628,
       498,
-      27,
+      28,
       10
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 127,
+    "id": 126,
     "original_text": "DOUBLE",
     "confidence": 0.9980342984199524,
     "bbox": [
@@ -7803,7 +7742,7 @@
     "group_id": "drawing_p4",
     "action": "translated",
     "translated_text": "",
-    "reason": "translated_group_merged",
+    "reason": "cache_hit_merged",
     "group_translated_text": "双针明线缝",
     "group_render_rect_xywh": [
       512,
@@ -7838,12 +7777,12 @@
     "is_bold": true
   },
   {
-    "id": 128,
+    "id": 127,
     "original_text": "Design",
-    "confidence": 0.9994648098945618,
+    "confidence": 0.9971079230308533,
     "bbox": [
       [
-        455.0,
+        454.0,
         543.0
       ],
       [
@@ -7855,14 +7794,14 @@
         557.0
       ],
       [
-        455.0,
+        454.0,
         557.0
       ]
     ],
     "rect_xywh": [
-      455,
+      454,
       543,
-      34,
+      35,
       14
     ],
     "region": "drawing",
@@ -7872,20 +7811,20 @@
     "reason": "cache_hit_merged",
     "group_translated_text": "设计包图像",
     "group_render_rect_xywh": [
-      455,
+      454,
       543,
-      35,
+      36,
       38
     ],
     "text_color_bgr": [
-      59,
-      46,
+      60,
+      47,
       20
     ],
     "text_color_rgb": [
       20,
-      46,
-      59
+      47,
+      60
     ],
     "best_text_color_rgb": [
       0,
@@ -7895,16 +7834,16 @@
     "text_color_mode": "estimated",
     "color_reason": "kmeans_color",
     "render_rect_xywh": [
-      455,
+      454,
       543,
-      34,
+      35,
       14
     ],
     "align": "center",
     "is_bold": true
   },
   {
-    "id": 129,
+    "id": 128,
     "original_text": "NEEDLE",
     "confidence": 0.9972081780433655,
     "bbox": [
@@ -7965,7 +7904,7 @@
     "is_bold": true
   },
   {
-    "id": 130,
+    "id": 129,
     "original_text": "pack",
     "confidence": 0.9991272687911987,
     "bbox": [
@@ -8026,7 +7965,7 @@
     "is_bold": true
   },
   {
-    "id": 131,
+    "id": 130,
     "original_text": "TOPSTITCH",
     "confidence": 0.99568772315979,
     "bbox": [
@@ -8087,7 +8026,7 @@
     "is_bold": true
   },
   {
-    "id": 132,
+    "id": 131,
     "original_text": "image",
     "confidence": 0.9375872611999512,
     "bbox": [
@@ -8148,7 +8087,7 @@
     "is_bold": true
   },
   {
-    "id": 133,
+    "id": 132,
     "original_text": "Brand Name/Logo:",
     "confidence": 0.9684156179428101,
     "bbox": null,
@@ -8162,7 +8101,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "品牌名称/标志:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8202,7 +8141,7 @@
     }
   },
   {
-    "id": 134,
+    "id": 133,
     "original_text": "Designer's Name:",
     "confidence": 0.9779173135757446,
     "bbox": null,
@@ -8216,7 +8155,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "设计师姓名:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8256,7 +8195,7 @@
     }
   },
   {
-    "id": 135,
+    "id": 134,
     "original_text": "Style Number:",
     "confidence": 0.9250854253768921,
     "bbox": null,
@@ -8270,7 +8209,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "款式编号:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8310,7 +8249,7 @@
     }
   },
   {
-    "id": 136,
+    "id": 135,
     "original_text": "Season/Release:",
     "confidence": 0.994615912437439,
     "bbox": null,
@@ -8324,7 +8263,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "季节 /发布:",
-    "reason": "translated_inline",
+    "reason": "cache_hit_inline",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8364,7 +8303,7 @@
     }
   },
   {
-    "id": 137,
+    "id": 136,
     "original_text": "Fit Block Reference",
     "confidence": 0.9656947255134583,
     "bbox": null,
@@ -8378,7 +8317,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "版型基准 参考",
-    "reason": "translated_inline",
+    "reason": "cache_hit_inline",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8418,7 +8357,7 @@
     }
   },
   {
-    "id": 138,
+    "id": 137,
     "original_text": "Factory Details:",
     "confidence": 0.971542239189148,
     "bbox": null,
@@ -8432,7 +8371,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "工厂详情:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8472,7 +8411,7 @@
     }
   },
   {
-    "id": 139,
+    "id": 138,
     "original_text": "Target Volume:",
     "confidence": 0.975685715675354,
     "bbox": null,
@@ -8486,7 +8425,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "目标体积:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8526,7 +8465,7 @@
     }
   },
   {
-    "id": 140,
+    "id": 139,
     "original_text": "Size Range/Sample:",
     "confidence": 0.9858030676841736,
     "bbox": null,
@@ -8540,7 +8479,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "尺寸范围/样本:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8580,7 +8519,7 @@
     }
   },
   {
-    "id": 141,
+    "id": 140,
     "original_text": "Contact Information:",
     "confidence": 0.9833881258964539,
     "bbox": null,
@@ -8594,7 +8533,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "联系方式:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8634,7 +8573,7 @@
     }
   },
   {
-    "id": 142,
+    "id": 141,
     "original_text": "Pattern File Name:",
     "confidence": 0.9713168740272522,
     "bbox": null,
@@ -8648,7 +8587,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "图案文件名:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8688,7 +8627,7 @@
     }
   },
   {
-    "id": 143,
+    "id": 142,
     "original_text": "Colorways:",
     "confidence": 0.9917429685592651,
     "bbox": null,
@@ -8702,7 +8641,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "配色方案:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8742,7 +8681,7 @@
     }
   },
   {
-    "id": 144,
+    "id": 143,
     "original_text": "Product Category:",
     "confidence": 0.9506933689117432,
     "bbox": null,
@@ -8756,7 +8695,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "产品类别:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8796,7 +8735,7 @@
     }
   },
   {
-    "id": 145,
+    "id": 144,
     "original_text": "StyleDescription:",
     "confidence": 0.9786454439163208,
     "bbox": null,
@@ -8810,7 +8749,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "样式描述:",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8850,7 +8789,7 @@
     }
   },
   {
-    "id": 146,
+    "id": 145,
     "original_text": "Placement",
     "confidence": 0.9945985078811646,
     "bbox": null,
@@ -8904,7 +8843,7 @@
     }
   },
   {
-    "id": 147,
+    "id": 146,
     "original_text": "Cost",
     "confidence": 0.994777262210846,
     "bbox": null,
@@ -8918,7 +8857,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "成本",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -8958,7 +8897,7 @@
     }
   },
   {
-    "id": 148,
+    "id": 147,
     "original_text": "Unit of Measure",
     "confidence": 0.9772145748138428,
     "bbox": null,
@@ -8972,7 +8911,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "计量单位",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9012,7 +8951,7 @@
     }
   },
   {
-    "id": 149,
+    "id": 148,
     "original_text": "Fabric:97% Cotton,3% Spandex Poplin5.5 oz,60",
     "confidence": 0.9232313632965088,
     "bbox": null,
@@ -9026,7 +8965,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "面料:97%棉,3%氨纶府绸5.5盎司,60支",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9066,7 +9005,7 @@
     }
   },
   {
-    "id": 150,
+    "id": 149,
     "original_text": "Main Fabric",
     "confidence": 0.9597862362861633,
     "bbox": null,
@@ -9080,7 +9019,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "主面料",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9120,7 +9059,7 @@
     }
   },
   {
-    "id": 151,
+    "id": 150,
     "original_text": "Blue Light",
     "confidence": 0.9711921811103821,
     "bbox": null,
@@ -9174,7 +9113,7 @@
     }
   },
   {
-    "id": 152,
+    "id": 151,
     "original_text": "As Per Requiremen",
     "confidence": 0.9850443601608276,
     "bbox": null,
@@ -9188,7 +9127,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "根据要求",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9228,7 +9167,7 @@
     }
   },
   {
-    "id": 153,
+    "id": 152,
     "original_text": "Yards",
     "confidence": 0.9891644716262817,
     "bbox": null,
@@ -9242,7 +9181,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "码",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9282,7 +9221,7 @@
     }
   },
   {
-    "id": 154,
+    "id": 153,
     "original_text": "Mocha Mousse",
     "confidence": 0.9808304309844971,
     "bbox": null,
@@ -9336,7 +9275,7 @@
     }
   },
   {
-    "id": 155,
+    "id": 154,
     "original_text": "Ultimate Gray",
     "confidence": 0.9632434844970703,
     "bbox": null,
@@ -9390,7 +9329,7 @@
     }
   },
   {
-    "id": 156,
+    "id": 155,
     "original_text": "All Seams",
     "confidence": 0.8637223839759827,
     "bbox": null,
@@ -9444,7 +9383,7 @@
     }
   },
   {
-    "id": 157,
+    "id": 156,
     "original_text": "DTM",
     "confidence": 0.9850249886512756,
     "bbox": null,
@@ -9498,7 +9437,7 @@
     }
   },
   {
-    "id": 158,
+    "id": 157,
     "original_text": "DTM",
     "confidence": 0.9850893020629883,
     "bbox": null,
@@ -9552,7 +9491,7 @@
     }
   },
   {
-    "id": 159,
+    "id": 158,
     "original_text": "DTM",
     "confidence": 0.971010684967041,
     "bbox": null,
@@ -9606,7 +9545,7 @@
     }
   },
   {
-    "id": 160,
+    "id": 159,
     "original_text": "As Per Requirement",
     "confidence": 0.9799870252609253,
     "bbox": null,
@@ -9660,7 +9599,7 @@
     }
   },
   {
-    "id": 161,
+    "id": 160,
     "original_text": "As Per Requirement",
     "confidence": 0.959751546382904,
     "bbox": null,
@@ -9714,7 +9653,7 @@
     }
   },
   {
-    "id": 162,
+    "id": 161,
     "original_text": "Thread:100% Polyester",
     "confidence": 0.9665213227272034,
     "bbox": null,
@@ -9728,7 +9667,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "线材:100%聚酯纤维",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9768,7 +9707,7 @@
     }
   },
   {
-    "id": 163,
+    "id": 162,
     "original_text": "Piping Cord:1/8,100% Hemp",
     "confidence": 0.9404392838478088,
     "bbox": null,
@@ -9782,7 +9721,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "绷带绳:1/8英寸,100%麻质",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9822,7 +9761,7 @@
     }
   },
   {
-    "id": 164,
+    "id": 163,
     "original_text": "Armholes",
     "confidence": 0.9861918687820435,
     "bbox": null,
@@ -9836,7 +9775,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "袖窿",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9876,7 +9815,7 @@
     }
   },
   {
-    "id": 165,
+    "id": 164,
     "original_text": "Beige",
     "confidence": 0.9701563715934753,
     "bbox": null,
@@ -9890,7 +9829,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "米色",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -9930,7 +9869,7 @@
     }
   },
   {
-    "id": 166,
+    "id": 165,
     "original_text": "Beige",
     "confidence": 0.9924781918525696,
     "bbox": null,
@@ -9984,7 +9923,7 @@
     }
   },
   {
-    "id": 167,
+    "id": 166,
     "original_text": "Beige",
     "confidence": 0.9884392619132996,
     "bbox": null,
@@ -10038,7 +9977,7 @@
     }
   },
   {
-    "id": 168,
+    "id": 167,
     "original_text": "As Per Requirement",
     "confidence": 0.9631052017211914,
     "bbox": null,
@@ -10092,7 +10031,7 @@
     }
   },
   {
-    "id": 169,
+    "id": 168,
     "original_text": "Yards",
     "confidence": 0.994045615196228,
     "bbox": null,
@@ -10146,7 +10085,7 @@
     }
   },
   {
-    "id": 170,
+    "id": 169,
     "original_text": "Interfacing:Fusable Light Weight",
     "confidence": 0.9624217748641968,
     "bbox": null,
@@ -10160,7 +10099,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "接口:可熔接轻质",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10200,7 +10139,7 @@
     }
   },
   {
-    "id": 171,
+    "id": 170,
     "original_text": "Back Neck",
     "confidence": 0.9587643146514893,
     "bbox": null,
@@ -10214,7 +10153,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "后颈",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10254,7 +10193,7 @@
     }
   },
   {
-    "id": 172,
+    "id": 171,
     "original_text": "White",
     "confidence": 0.9975292086601257,
     "bbox": null,
@@ -10268,7 +10207,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "白色",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10308,7 +10247,7 @@
     }
   },
   {
-    "id": 173,
+    "id": 172,
     "original_text": "Black",
     "confidence": 0.9857845306396484,
     "bbox": null,
@@ -10322,7 +10261,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "黑色",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10362,7 +10301,7 @@
     }
   },
   {
-    "id": 174,
+    "id": 173,
     "original_text": "Black",
     "confidence": 0.9891412854194641,
     "bbox": null,
@@ -10416,7 +10355,7 @@
     }
   },
   {
-    "id": 175,
+    "id": 174,
     "original_text": "As Per Requiremen",
     "confidence": 0.9835272431373596,
     "bbox": null,
@@ -10470,7 +10409,7 @@
     }
   },
   {
-    "id": 176,
+    "id": 175,
     "original_text": "Yards",
     "confidence": 0.994391918182373,
     "bbox": null,
@@ -10524,7 +10463,7 @@
     }
   },
   {
-    "id": 177,
+    "id": 176,
     "original_text": "Zipper:#5 Close End with Auto-Lock Slider",
     "confidence": 0.9433661699295044,
     "bbox": null,
@@ -10538,7 +10477,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "拉链:#5 闭口式自动锁扣滑头",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10578,7 +10517,7 @@
     }
   },
   {
-    "id": 178,
+    "id": 177,
     "original_text": "CB",
     "confidence": 0.9760951995849609,
     "bbox": null,
@@ -10632,7 +10571,7 @@
     }
   },
   {
-    "id": 179,
+    "id": 178,
     "original_text": "YKK:316",
     "confidence": 0.9186386466026306,
     "bbox": null,
@@ -10646,7 +10585,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "YKK:316",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10686,7 +10625,7 @@
     }
   },
   {
-    "id": 180,
+    "id": 179,
     "original_text": "YKK:366",
     "confidence": 0.9362646341323853,
     "bbox": null,
@@ -10700,7 +10639,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "YKK:366",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10740,7 +10679,7 @@
     }
   },
   {
-    "id": 181,
+    "id": 180,
     "original_text": "YKK:189",
     "confidence": 0.928855299949646,
     "bbox": null,
@@ -10754,7 +10693,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "YKK:189",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10794,7 +10733,7 @@
     }
   },
   {
-    "id": 182,
+    "id": 181,
     "original_text": "1",
     "confidence": 0.9921714067459106,
     "bbox": null,
@@ -10848,7 +10787,7 @@
     }
   },
   {
-    "id": 183,
+    "id": 182,
     "original_text": "18L",
     "confidence": 0.9637143611907959,
     "bbox": null,
@@ -10902,7 +10841,7 @@
     }
   },
   {
-    "id": 184,
+    "id": 183,
     "original_text": "Care and Content Label:100% Hemp",
     "confidence": 0.9472620487213135,
     "bbox": null,
@@ -10916,7 +10855,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "护理与成分标签:100%麻纤维",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -10956,7 +10895,7 @@
     }
   },
   {
-    "id": 185,
+    "id": 184,
     "original_text": "4From Hem",
     "confidence": 0.9666886925697327,
     "bbox": null,
@@ -10970,7 +10909,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "4来自 下摆",
-    "reason": "translated_inline",
+    "reason": "cache_hit_inline",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -11010,7 +10949,7 @@
     }
   },
   {
-    "id": 186,
+    "id": 185,
     "original_text": "Natural",
     "confidence": 0.9350411295890808,
     "bbox": null,
@@ -11064,7 +11003,7 @@
     }
   },
   {
-    "id": 187,
+    "id": 186,
     "original_text": "Natural",
     "confidence": 0.989953875541687,
     "bbox": null,
@@ -11118,7 +11057,7 @@
     }
   },
   {
-    "id": 188,
+    "id": 187,
     "original_text": "Natural",
     "confidence": 0.9786111116409302,
     "bbox": null,
@@ -11172,7 +11111,7 @@
     }
   },
   {
-    "id": 189,
+    "id": 188,
     "original_text": "1",
     "confidence": 0.9942571520805359,
     "bbox": null,
@@ -11226,7 +11165,7 @@
     }
   },
   {
-    "id": 190,
+    "id": 189,
     "original_text": "Each",
     "confidence": 0.9916965365409851,
     "bbox": null,
@@ -11240,7 +11179,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "每个",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -11280,7 +11219,7 @@
     }
   },
   {
-    "id": 191,
+    "id": 190,
     "original_text": "Main Labet:Hemp Screen Printed Logo",
     "confidence": 0.954112708568573,
     "bbox": null,
@@ -11294,7 +11233,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "主拉贝特:大麻丝网印刷标识",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -11334,7 +11273,7 @@
     }
   },
   {
-    "id": 192,
+    "id": 191,
     "original_text": "CB",
     "confidence": 0.9841518402099609,
     "bbox": null,
@@ -11388,7 +11327,7 @@
     }
   },
   {
-    "id": 193,
+    "id": 192,
     "original_text": "Natural",
     "confidence": 0.9764220118522644,
     "bbox": null,
@@ -11442,7 +11381,7 @@
     }
   },
   {
-    "id": 194,
+    "id": 193,
     "original_text": "Natural",
     "confidence": 0.9896231889724731,
     "bbox": null,
@@ -11496,7 +11435,7 @@
     }
   },
   {
-    "id": 195,
+    "id": 194,
     "original_text": "Natural",
     "confidence": 0.987434446811676,
     "bbox": null,
@@ -11550,7 +11489,7 @@
     }
   },
   {
-    "id": 196,
+    "id": 195,
     "original_text": "1",
     "confidence": 0.9876328706741333,
     "bbox": null,
@@ -11604,7 +11543,7 @@
     }
   },
   {
-    "id": 197,
+    "id": 196,
     "original_text": "Each",
     "confidence": 0.9913831949234009,
     "bbox": null,
@@ -11658,7 +11597,7 @@
     }
   },
   {
-    "id": 198,
+    "id": 197,
     "original_text": "CB",
     "confidence": 0.984827995300293,
     "bbox": null,
@@ -11712,7 +11651,7 @@
     }
   },
   {
-    "id": 199,
+    "id": 198,
     "original_text": "Natural",
     "confidence": 0.988320529460907,
     "bbox": null,
@@ -11766,7 +11705,7 @@
     }
   },
   {
-    "id": 200,
+    "id": 199,
     "original_text": "Natural",
     "confidence": 0.9913462996482849,
     "bbox": null,
@@ -11820,7 +11759,7 @@
     }
   },
   {
-    "id": 201,
+    "id": 200,
     "original_text": "Natural",
     "confidence": 0.9934110641479492,
     "bbox": null,
@@ -11874,7 +11813,7 @@
     }
   },
   {
-    "id": 202,
+    "id": 201,
     "original_text": "1",
     "confidence": 0.9944327473640442,
     "bbox": null,
@@ -11928,7 +11867,7 @@
     }
   },
   {
-    "id": 203,
+    "id": 202,
     "original_text": "Each",
     "confidence": 0.9930553436279297,
     "bbox": null,
@@ -11982,7 +11921,7 @@
     }
   },
   {
-    "id": 204,
+    "id": 203,
     "original_text": "Size Labet:Hemp Screen Printed Logo",
     "confidence": 0.955872654914856,
     "bbox": null,
@@ -11996,7 +11935,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "尺寸标签:麻质丝网印刷标识",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -12036,7 +11975,7 @@
     }
   },
   {
-    "id": 205,
+    "id": 204,
     "original_text": "Back Neck",
     "confidence": 0.9608891606330872,
     "bbox": null,
@@ -12090,7 +12029,7 @@
     }
   },
   {
-    "id": 206,
+    "id": 205,
     "original_text": "White",
     "confidence": 0.9975897073745728,
     "bbox": null,
@@ -12144,7 +12083,7 @@
     }
   },
   {
-    "id": 207,
+    "id": 206,
     "original_text": "White",
     "confidence": 0.9952653050422668,
     "bbox": null,
@@ -12198,7 +12137,7 @@
     }
   },
   {
-    "id": 208,
+    "id": 207,
     "original_text": "White",
     "confidence": 0.9973245859146118,
     "bbox": null,
@@ -12252,7 +12191,7 @@
     }
   },
   {
-    "id": 209,
+    "id": 208,
     "original_text": "1",
     "confidence": 0.9947571754455566,
     "bbox": null,
@@ -12306,7 +12245,7 @@
     }
   },
   {
-    "id": 210,
+    "id": 209,
     "original_text": "Each",
     "confidence": 0.990821897983551,
     "bbox": null,
@@ -12360,7 +12299,7 @@
     }
   },
   {
-    "id": 211,
+    "id": 210,
     "original_text": "Hang Tag:100% Recycled Paper",
     "confidence": 0.9396042823791504,
     "bbox": null,
@@ -12374,7 +12313,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "吊牌:100%再生纸",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -12414,7 +12353,7 @@
     }
   },
   {
-    "id": 212,
+    "id": 211,
     "original_text": "Price Tag:100% Recycled Pape",
     "confidence": 0.9420280456542969,
     "bbox": null,
@@ -12428,7 +12367,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "价格标签:100%再生纸",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -12468,7 +12407,7 @@
     }
   },
   {
-    "id": 213,
+    "id": 212,
     "original_text": "Back Neck",
     "confidence": 0.962169349193573,
     "bbox": null,
@@ -12522,7 +12461,7 @@
     }
   },
   {
-    "id": 214,
+    "id": 213,
     "original_text": "White",
     "confidence": 0.9962970614433289,
     "bbox": null,
@@ -12576,7 +12515,7 @@
     }
   },
   {
-    "id": 215,
+    "id": 214,
     "original_text": "White",
     "confidence": 0.994406521320343,
     "bbox": null,
@@ -12630,7 +12569,7 @@
     }
   },
   {
-    "id": 216,
+    "id": 215,
     "original_text": "White",
     "confidence": 0.9950445294380188,
     "bbox": null,
@@ -12684,7 +12623,7 @@
     }
   },
   {
-    "id": 217,
+    "id": 216,
     "original_text": "1",
     "confidence": 0.994322657585144,
     "bbox": null,
@@ -12738,7 +12677,7 @@
     }
   },
   {
-    "id": 218,
+    "id": 217,
     "original_text": "Each",
     "confidence": 0.9961376190185547,
     "bbox": null,
@@ -12792,7 +12731,7 @@
     }
   },
   {
-    "id": 219,
+    "id": 218,
     "original_text": "'ach",
     "confidence": 0.8987855315208435,
     "bbox": null,
@@ -12806,7 +12745,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "但是",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -12846,7 +12785,7 @@
     }
   },
   {
-    "id": 220,
+    "id": 219,
     "original_text": "Back Neck",
     "confidence": 0.9585097432136536,
     "bbox": null,
@@ -12900,7 +12839,7 @@
     }
   },
   {
-    "id": 221,
+    "id": 220,
     "original_text": "Clear",
     "confidence": 0.9932869076728821,
     "bbox": null,
@@ -12954,7 +12893,7 @@
     }
   },
   {
-    "id": 222,
+    "id": 221,
     "original_text": "Clear",
     "confidence": 0.9934929609298706,
     "bbox": null,
@@ -13008,7 +12947,7 @@
     }
   },
   {
-    "id": 223,
+    "id": 222,
     "original_text": "Clear",
     "confidence": 0.9912511706352234,
     "bbox": null,
@@ -13062,7 +13001,7 @@
     }
   },
   {
-    "id": 224,
+    "id": 223,
     "original_text": "1",
     "confidence": 0.9931656718254089,
     "bbox": null,
@@ -13116,7 +13055,7 @@
     }
   },
   {
-    "id": 225,
+    "id": 224,
     "original_text": "Swift Tack:1,100%RecycledPolypropylene",
     "confidence": 0.9753473401069641,
     "bbox": null,
@@ -13130,7 +13069,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "速粘胶带:100%再生聚丙烯",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -13170,7 +13109,7 @@
     }
   },
   {
-    "id": 226,
+    "id": 225,
     "original_text": "Garment Bag:Eco Garment Bags",
     "confidence": 0.9514095187187195,
     "bbox": null,
@@ -13184,7 +13123,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "衣物袋:环保衣物袋",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -13224,7 +13163,7 @@
     }
   },
   {
-    "id": 227,
+    "id": 226,
     "original_text": "Packaging",
     "confidence": 0.992232620716095,
     "bbox": null,
@@ -13238,7 +13177,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "包装",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -13278,7 +13217,7 @@
     }
   },
   {
-    "id": 228,
+    "id": 227,
     "original_text": "Clear",
     "confidence": 0.9941887855529785,
     "bbox": null,
@@ -13332,7 +13271,7 @@
     }
   },
   {
-    "id": 229,
+    "id": 228,
     "original_text": "Clear",
     "confidence": 0.9961482882499695,
     "bbox": null,
@@ -13386,7 +13325,7 @@
     }
   },
   {
-    "id": 230,
+    "id": 229,
     "original_text": "Clear",
     "confidence": 0.9896970987319946,
     "bbox": null,
@@ -13440,7 +13379,7 @@
     }
   },
   {
-    "id": 231,
+    "id": 230,
     "original_text": "1",
     "confidence": 0.9936488270759583,
     "bbox": null,
@@ -13494,7 +13433,7 @@
     }
   },
   {
-    "id": 232,
+    "id": 231,
     "original_text": "Tissue Paper:100% Recycled Paper",
     "confidence": 0.9364632368087769,
     "bbox": null,
@@ -13508,7 +13447,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "卫生纸:100%再生纸",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -13548,7 +13487,7 @@
     }
   },
   {
-    "id": 233,
+    "id": 232,
     "original_text": "Packaging",
     "confidence": 0.9891175031661987,
     "bbox": null,
@@ -13602,7 +13541,7 @@
     }
   },
   {
-    "id": 234,
+    "id": 233,
     "original_text": "Beige",
     "confidence": 0.9920787811279297,
     "bbox": null,
@@ -13656,7 +13595,7 @@
     }
   },
   {
-    "id": 235,
+    "id": 234,
     "original_text": "Beige",
     "confidence": 0.9943532943725586,
     "bbox": null,
@@ -13710,7 +13649,7 @@
     }
   },
   {
-    "id": 236,
+    "id": 235,
     "original_text": "Beige",
     "confidence": 0.9925824403762817,
     "bbox": null,
@@ -13764,7 +13703,7 @@
     }
   },
   {
-    "id": 237,
+    "id": 236,
     "original_text": "As Per Requirement",
     "confidence": 0.9841120839118958,
     "bbox": null,
@@ -13818,7 +13757,7 @@
     }
   },
   {
-    "id": 238,
+    "id": 237,
     "original_text": "Each",
     "confidence": 0.9855976104736328,
     "bbox": null,
@@ -13872,7 +13811,7 @@
     }
   },
   {
-    "id": 239,
+    "id": 238,
     "original_text": "Packaging Desiccant:Micro-Pak Clay",
     "confidence": 0.9591103792190552,
     "bbox": null,
@@ -13886,7 +13825,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "包装干燥剂:微粒粘土干燥剂",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -13926,7 +13865,7 @@
     }
   },
   {
-    "id": 240,
+    "id": 239,
     "original_text": "Packaging",
     "confidence": 0.9898436069488525,
     "bbox": null,
@@ -13980,7 +13919,7 @@
     }
   },
   {
-    "id": 241,
+    "id": 240,
     "original_text": "N/A",
     "confidence": 0.9951128959655762,
     "bbox": null,
@@ -13994,7 +13933,7 @@
     "group_id": null,
     "action": "translated",
     "translated_text": "不适用",
-    "reason": "translated",
+    "reason": "cache_hit",
     "group_translated_text": "",
     "group_render_rect_xywh": null,
     "text_color_bgr": [
@@ -14034,7 +13973,7 @@
     }
   },
   {
-    "id": 242,
+    "id": 241,
     "original_text": "N/A",
     "confidence": 0.9854683876037598,
     "bbox": null,
@@ -14088,7 +14027,7 @@
     }
   },
   {
-    "id": 243,
+    "id": 242,
     "original_text": "N/A",
     "confidence": 0.9893730282783508,
     "bbox": null,
@@ -14142,7 +14081,7 @@
     }
   },
   {
-    "id": 244,
+    "id": 243,
     "original_text": "1",
     "confidence": 0.9931029081344604,
     "bbox": null,
@@ -14196,7 +14135,7 @@
     }
   },
   {
-    "id": 245,
+    "id": 244,
     "original_text": "Each",
     "confidence": 0.9914047718048096,
     "bbox": null,

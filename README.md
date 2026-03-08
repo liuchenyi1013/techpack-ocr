@@ -32,7 +32,7 @@ sudo docker run --rm \
   -v "$(pwd)/output:/app/output" \
   techpack-ocr \
   python -m app.main \
-  --image "examples/techpack_img1.png" \
+  --image "input/techpack_img1.png" \
   --translator deepl \
   --deepl_api_key "fb268619-73aa-4a3d-83b7-8ccbe11f22fe:fx" \
   --glossary assets/glossary_fashion_v2.json \
@@ -47,7 +47,7 @@ sudo docker run --rm \
   -v "$(pwd)/output:/app/output" \
   techpack-ocr \
   python -m app.main \
-  --image "examples/techpack_img1.png" \
+  --image "input/techpack_img1.png" \
   --translator deepl \
   --deepl_api_key "fb268619-73aa-4a3d-83b7-8ccbe11f22fe:fx" \
   --glossary assets/glossary_fashion_v2.json \
