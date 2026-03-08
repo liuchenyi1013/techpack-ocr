@@ -1,0 +1,96 @@
+{
+  "terms": [
+    {
+      "pattern": "\\bMocha\\s+Mousse\\b",
+      "replacement": "摩卡慕斯色",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bUltimate\\s+Gray\\b",
+      "replacement": "终极灰",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bBlue\\s+Light\\b",
+      "replacement": "淡蓝色",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bPlacement\\b",
+      "replacement": "部位",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bDTM\\b",
+      "replacement": "色配",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bHem\\b",
+      "replacement": "下摆",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bSeason\\b",
+      "replacement": "季节",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bFit\\s+Block\\b",
+      "replacement": "版型基准",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bCB\\b",
+      "replacement": "后中",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bCF\\b",
+      "replacement": "前中",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bNatural\\b",
+      "replacement": "原色",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bClear\\b",
+      "replacement": "透明",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bAs\\s+Per\\s+Requirement\\b",
+      "replacement": "根据要求",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\bZIG\\s*ZAC\\b",
+      "replacement": "之字形",
+      "action": "replace",
+      "flags": "i"
+    },
+    {
+      "pattern": "\\ball\\s+seams\\b",
+      "replacement": "所有缝线",
+      "action": "replace",
+      "flags": "i"
+    }
+
+  ]
+}
+
